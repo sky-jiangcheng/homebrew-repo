@@ -14,7 +14,7 @@
 # Version is stamped by scripts/update-manifests.sh from wails.json
 # (info.productVersion) — never edit it by hand.
 cask "reponest-mcp" do
-  version "2.56.5"
+  version "2.57.0"
   name "Cinder MCP Server"
   desc "MCP stdio server exposing the Cinder local knowledge base to AI agents"
   homepage "https://github.com/sky-jiangcheng/cinder"
@@ -24,12 +24,12 @@ cask "reponest-mcp" do
 
   on_arm do
     url "https://github.com/sky-jiangcheng/cinder/releases/download/v#{version}/cinder-mcp-#{version}-darwin-arm64.tar.gz"
-    sha256 "76736211929a2a2b5501f23286eee4bbf1e14170c0731beec5ca7460113cba0a"
+    sha256 "feb2b06760af1dcb6d7c8001de19a99e7d74b19be151fc87657a26e695025a68"
   end
 
   on_intel do
     url "https://github.com/sky-jiangcheng/cinder/releases/download/v#{version}/cinder-mcp-#{version}-darwin-amd64.tar.gz"
-    sha256 "6c451d4bb6338799a365d3314bbead486c1ed7b93eafad1ae57d9b03eb9f5e5a"
+    sha256 "54395b58b7019922b28cd1c7dbdb44d1b762a0619c0ae0aab8f44e77134736c9"
   end
 
   # The tarball stages `cinder-mcp` plus a `repotory-mcp` symlink; `binary`
