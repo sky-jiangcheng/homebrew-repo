@@ -14,7 +14,7 @@
 # sha256 must be filled after each release is published; Homebrew hard-fails on
 # a mismatch, which is exactly what we want from a placeholder.
 cask "reponest" do
-  version "2.58.5"
+  version "2.59.0"
   name "Cinder Desktop"
   desc "Local-first code project context base"
   homepage "https://github.com/sky-jiangcheng/cinder"
@@ -24,12 +24,12 @@ cask "reponest" do
 
   on_arm do
     url "https://github.com/sky-jiangcheng/cinder/releases/download/v#{version}/Cinder-#{version}-darwin-arm64.dmg"
-    sha256 "a3d711e97e8230661e564769d812d3ad2fa4d52901679358cb140ed91df7489a"
+    sha256 "e3e7f7831f05e10e94fce3c74334497146c208442b3dff4c7efbefee3551ee4c"
   end
 
   on_intel do
     url "https://github.com/sky-jiangcheng/cinder/releases/download/v#{version}/Cinder-#{version}-darwin-amd64.dmg"
-    sha256 "2ea4d6739e3a8cd36099aec6512160ce9637dd068525e6f26bd6b846a0167709"
+    sha256 "0fb637ffd145486419a3fb14b789ffc9c3dea2d66358663a6ffb88f6990c37dc"
   end
 
   # The bundle inside the DMG is named after wails.json's `name`
